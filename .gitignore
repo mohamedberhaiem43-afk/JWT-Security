@@ -1,0 +1,6 @@
+.vs/
+bin/
+obj/
+*.user
+SecureAPI_JWT/appsettings.json
+*.pdf
